@@ -24,8 +24,3 @@ Relatório interativo para acompanhamento de indicadores de produção, constru�
 ## 🤖 Uso de IA
 
 O dashboard em Power BI foi desenvolvido com auxílio de inteligência artificial.
-
----
-
-**Eduardo Marques Barbosa** · Análise e Desenvolvimento de Sistemas
-[GitHub](https://github.com/edumarques7) · [LinkedIn](https://linkedin.com/in/edumarques7)
